@@ -12,7 +12,7 @@ In the folder for your new project, run `npm install` to install the dependencie
 
 Rather than use AMD (Require.js) or CommonJS (Browserify) modules, apps built using the Ember App Kit use [ES6 modules](http://www.thomasboyt.com/2013/06/21/es6-module-transpiler), which are built through the [ES6 module transpiler](https://github.com/square/es6-module-transpiler). This means that you can build your apps using syntax that will be used in future JavaScript versions, but output AMD modules that can be used by existing JS libraries.
 
-If you've built Ember.js apps before, you're probably used to stuffing everything into a global namespace, following naming conventions so the app can automatically resolve its dependencies (for example, `App.FooRoute` would know to render `App.FooView` by default). Using the [custom loader](https://github.com/stefanpenner/ember-app-kit/blob/master/vendor/loader.js), Ember App Kit apps have similar abilities, but using ES6 modules instead of a global namespace.
+If you've built Ember.js apps before, you're probably used to stuffing everything into a global namespace, following naming conventions so the app can automatically resolve its dependencies (for example, `App.FooRoute` would know to render `App.FooView` by default). Using the [custom resolver](https://github.com/stefanpenner/ember-app-kit/blob/master/vendor/loader.js), Ember App Kit apps have similar abilities, but using ES6 modules instead of a global namespace.
 
 For example, this route definition in `app/routes/index.js`:
 
@@ -26,7 +26,7 @@ var IndexRoute = Ember.Route.extend({
 export default IndexRoute;
 ```
 
-Will be built to a module called `routes/index`. Using the loader, when Ember looks up the index route, it will find this module and use the `IndexRoute` object that it exports.
+Will be built to a module called `routes/index`. Using the resolver, when Ember looks up the index route, it will find this module and use the `IndexRoute` object that it exports.
 
 Of course, while automatic resolving is awesome, you can always manually require dependencies with the following syntax:
 
