@@ -38,4 +38,32 @@ Which will load the default export (aliased as `MyModel`) from `app/models/foo-m
 
 ## Testing
 
+The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library for testing. The included tests demonstrate how to write both unit tests, along with acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
+
+To run the tests in your browser, you can simply run `grunt server` and navigate to `http://0.0.0.0:8000/tests`. Note that just like your app, your tests will auto rebuild when `grunt server` is running.
+
+### Karma
+
+The app kit comes with a premade configuration file for running tests in [Karma](http://karma-runner.github.io/0.8/index.html). Karma is a test runner developed by Google for easier cross-browser testing. By default, the `karma` task comes with three tasks:
+
+* `grunt karma:ci` runs your tests in [PhantomJS](http://phantomjs.org/), and is intended primarily for running on a CI server (such as Travis CI).
+* `grunt karma:test` runs your tests in Google Chrome, and also watches your app for changes. *For best results with this, run `grunt server` as a separate process to auto-rebuild your application!*
+* `grunt karma:browser` runs your tests once in Chrome, Chrome Canary, Safari, Firefox, and PhantomJS.
+
+To modify these tasks, edit `tasks/options/karma.js`.
+
+### Travis CI
+
+The app kit comes with a premade `.travis.yml` to run your tests on [Travis CI](https://travis-ci.org/). Travis CI will run the `test` script specified in your `package.json` file. By default, this is is set to `grunt build:debug && grunt karma:ci`.
+
 ## Extras
+
+These are optional features your app can use.
+
+### LESS or Sass
+
+You can use [LESS](http://lesscss.org/) or [Sass](http://sass-lang.com/) *(scss only)* by uncommenting either task's entry in `Gruntfile.js` and installing the appropriate Grunt plugin (`grunt-contrib-less` or `grunt-sass`). By default, their tasks are configured to simply compile all of the `*.less*` or `*.scss` files in `app/styles` to `app.css` in your output.
+
+### CoffeeScript
+
+The ES6 module transpiler has full support for [CoffeeScript](http://coffeescript.org/), and Ember App Kit does too. Simply uncomment the `coffee` entry in `Gruntfile.js` and install `grunt-contrib-coffee`. CoffeeScript can be used in both your app's source and in tests.
