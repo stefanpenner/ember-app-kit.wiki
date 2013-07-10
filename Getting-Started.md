@@ -38,7 +38,7 @@ Which will load the default export (aliased as `MyModel`) from `app/models/foo-m
 
 ## Testing
 
-The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library for testing. The included tests demonstrate how to write both unit tests, along with acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
+The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library for testing. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
 
 To run the tests in your browser, you can simply run `grunt server` and navigate to `http://0.0.0.0:8000/tests`. Note that just like your app, your tests will auto rebuild when `grunt server` is running.
 
