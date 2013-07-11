@@ -77,3 +77,7 @@ You can use [LESS](http://lesscss.org/) or [Sass](http://sass-lang.com/) *(scss 
 ### CoffeeScript
 
 The ES6 module transpiler has full support for [CoffeeScript](http://coffeescript.org/), and Ember App Kit does too. Simply uncomment the `coffee` entry in `Gruntfile.js` and install `grunt-contrib-coffee`. CoffeeScript can be used in both your app's source and in tests.
+
+### Ember Data
+
+While the App Kit doesn't come with Ember Data, it can easily be installed by downloading it to your `vendor/` folder and adding it to the vendor block in `public/index.html`.
