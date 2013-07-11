@@ -40,21 +40,21 @@ Which will load the default export (aliased as `MyModel`) from `app/models/foo-m
 
 The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library for testing. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
 
-To run the tests in your browser, you can simply run `grunt server` and navigate to `http://0.0.0.0:8000/tests`. Note that just like your app, your tests will auto rebuild when `grunt server` is running.
+To run the tests in your browser using the QUnit interface, run `grunt server` and navigate to `http://0.0.0.0:8000/tests`. Note that just like your app, your tests will auto rebuild when `grunt server` is running.
 
-### Karma
+### Using Karma
 
-The app kit comes with a premade configuration file for running tests in [Karma](http://karma-runner.github.io/0.8/index.html). Karma is a test runner developed by Google for easier cross-browser testing. By default, the `karma` task comes with three tasks:
+The app kit comes with a premade configuration file for running tests in [Karma](http://karma-runner.github.io/0.8/index.html). Karma is a test runner developed by Google for easier cross-browser testing. By default, your app has three tasks for testing:
 
-* `grunt karma:ci` runs your tests in [PhantomJS](http://phantomjs.org/), and is intended primarily for running on a CI server (such as Travis CI).
-* `grunt karma:test` runs your tests in Google Chrome, and also watches your app for changes. *For best results with this, run `grunt server` as a separate process to auto-rebuild your application!*
-* `grunt karma:browser` runs your tests once in Chrome, Chrome Canary, Safari, Firefox, and PhantomJS.
+* `grunt test` runs your application's tests once using Google Chrome. It outputs code coverage information to the terminal and in `tmp/public/coverage`.
+* `grunt test:ci` runs your tests in [PhantomJS](http://phantomjs.org/), and is intended primarily for running on a CI server (such as Travis CI).
+* `grunt test:server` is similar to `grunt server` in that it will automatically watch and rebuild your application on changes. It will also rerun your tests automatically when your code is updated. Unlike running the tests directly through the QUnit page, however, test results are output in the terminal and not the browser.
 
-To modify these tasks, edit `tasks/options/karma.js`.
+To modify these tests (including the browser used), edit `tasks/options/karma.js`.
 
 ### Travis CI
 
-The app kit comes with a premade `.travis.yml` to run your tests on [Travis CI](https://travis-ci.org/). Travis CI will run the `test` script specified in your `package.json` file. By default, this is is set to `grunt build:debug && grunt karma:ci`.
+The app kit comes with a premade `.travis.yml` to run your tests on [Travis CI](https://travis-ci.org/). Travis CI will run the `test` script specified in your `package.json` file. By default, this is is set to `grunt build:debug test:ci`.
 
 ## Extras
 
