@@ -8,6 +8,10 @@ In the folder for your new project, run `npm install` to install the dependencie
 
 ## Developing
 
+### Running
+
+### Building
+
 ### ES6 Modules & the resolver
 
 Rather than use AMD (Require.js) or CommonJS (Browserify) modules, apps built using the Ember App Kit use [ES6 modules](http://www.thomasboyt.com/2013/06/21/es6-module-transpiler), which are built through the [ES6 module transpiler](https://github.com/square/es6-module-transpiler). This means that you can build your apps using syntax that will be used in future JavaScript versions, but output AMD modules that can be used by existing JS libraries.
