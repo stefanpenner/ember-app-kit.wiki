@@ -8,9 +8,7 @@ In the folder for your new project, run `npm install` to install the dependencie
 
 ## Developing
 
-### Running
-
-### Building
+`grunt server` is the main task used for development. It runs a static [Connect](http://www.senchalabs.org/connect/) server for both your application and its tests, and will automatically rebuild your files in the background as you update them. For a full list of the build tasks that this runs, see your `Gruntfile.js`.
 
 ### ES6 Modules & the resolver
 
@@ -59,6 +57,14 @@ To modify these tests (including the browser used), edit `tasks/options/karma.js
 ### Travis CI
 
 The app kit comes with a premade `.travis.yml` to run your tests on [Travis CI](https://travis-ci.org/). Travis CI will run the `test` script specified in your `package.json` file. By default, this is is set to `grunt build:debug test:ci`.
+
+## Deploying
+
+`grunt build:dist` builds a minified, production-ready version of your application to `tmp/public`. After building, you can preview this version with `grunt server:dist`.
+
+By default, `build:dist` will minify and uniquely stamp `app.css`, `vendor.css`, your JS vendor dependencies, and your built `app.js` and `templates.js`. This task uses [grunt-usemin](https://github.com/yeoman/grunt-usemin) and [grunt-rev](https://github.com/cbas/grunt-rev). See their documentation, as well as their task configurations and `public/index.html`, for more information on customizing their behavior.
+
+If you use Amazon S3 for hosting your assets, you may want to look into [grunt-s3](https://github.com/pifantastic/grunt-s3) for deploying your built application.
 
 ## Extras
 
