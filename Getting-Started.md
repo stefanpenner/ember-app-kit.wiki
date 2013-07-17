@@ -81,3 +81,7 @@ The ES6 module transpiler has full support for [CoffeeScript](http://coffeescrip
 ### Ember Data
 
 While the App Kit doesn't come with [Ember Data](https://github.com/emberjs/data), it can easily be added by [downloading](http://builds.emberjs.com.s3.amazonaws.com/ember-data-latest.js) it to your `vendor/` folder and adding a script tag for it in `public/index.html`.
+
+### Bower
+
+Your app can optionally use [bower](http://bower.io/) for managing your client-side dependencies (jQuery, Handlebars, and Ember). The directory is preconfigured to use Bower out of the box, but make sure you remove the pre-existing dependencies in your `vendor/` directory from source control.
