@@ -80,7 +80,7 @@ The ES6 module transpiler has full support for [CoffeeScript](http://coffeescrip
 
 ### Ember Data
 
-While the App Kit doesn't come with [Ember Data](https://github.com/emberjs/data), it can easily be added by [downloading](http://builds.emberjs.com.s3.amazonaws.com/ember-data-latest.js) it to your `vendor/` folder and adding a script tag for it in `public/index.html`.
+While the App Kit doesn't come with [Ember Data](https://github.com/emberjs/data), it can easily be added by [downloading](http://builds.emberjs.com.s3.amazonaws.com/ember-data-latest.js) it to your `vendor/` folder and adding a script tag for it in `public/index.html`. You can also install Ember Data via Bower (see below).
 
 ### Bower
 
