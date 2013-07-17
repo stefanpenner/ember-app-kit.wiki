@@ -84,4 +84,4 @@ While the App Kit doesn't come with [Ember Data](https://github.com/emberjs/data
 
 ### Bower
 
-Your app can optionally use [bower](http://bower.io/) for managing your client-side dependencies (jQuery, Handlebars, and Ember). The directory is preconfigured to use Bower out of the box, but make sure you remove the pre-existing dependencies in your `vendor/` directory from source control.
+Your app can optionally use [Bower](http://bower.io/) for managing your client-side dependencies (jQuery, Handlebars, and Ember). The directory is preconfigured to use Bower out of the box, but make sure you remove the pre-existing dependencies in your `vendor/` directory from source control.
