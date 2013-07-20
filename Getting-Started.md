@@ -70,9 +70,9 @@ If you use Amazon S3 for hosting your assets, you may want to look into [grunt-s
 
 These are optional features your app can use.
 
-### LESS or Sass
+### LESS, Sass, or Stylus
 
-You can use [LESS](http://lesscss.org/) or [Sass](http://sass-lang.com/) *(scss only)* by uncommenting either task's entry in `Gruntfile.js` and installing the appropriate Grunt plugin (`grunt-contrib-less` or `grunt-sass`). By default, their tasks are configured to simply compile all of the `*.less*` or `*.scss` files in `app/styles` to `app.css` in your output.
+You can use [LESS](http://lesscss.org/), [Sass](http://sass-lang.com/) *(scss only)*, or [Stylus](http://learnboost.github.io/stylus/) by uncommenting the corresponding line in `Gruntfile.js` and installing the appropriate Grunt plugin: (`grunt-contrib-less`, `grunt-sass`, or `grunt-contrib-stylus`). By default, their tasks are configured to simply compile all of the `*.less*`, `*.scss`, or `*.styl` files in `app/styles` to `app.css` in your output.
 
 ### CoffeeScript
 
