@@ -22,6 +22,19 @@ When you run `grunt server` you may see the following message:
 ```
 You can ignore this message for the time being, grunt server task should still run despite this message.
 
+### Installing grunt without sudo
+If you are an OS X user and you are not able to install or would like to install grunt without administrator privileges, e.g. without `sudo` then you can change the npm prefix.
+
+```
+npm set prefix ~/npm  
+```
+
+This command will configure `npm` to install its packages in the an npm folder in your home directory owned by your user account. You will need to make sire the bin and lib folders are in your PATH.
+```sh
+PATH=$PATH:$HOME/npm # Add npm modules to PATH for scripting
+PATH=$PATH:$HOME/npm/bin # Add npm modules to PATH for scripting
+PATH=$PATH:$HOME/npm/lib # Add npm modules to PATH for scripting
+```
 
 ## Developing
 
