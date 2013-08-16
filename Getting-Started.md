@@ -10,6 +10,8 @@ In the folder for your new project, run `npm install` to install the dependencie
 
 `grunt server` is the main task used for development. It runs a static [Connect](http://www.senchalabs.org/connect/) server for both your application and its tests, and will automatically rebuild your files in the background as you update them. For a full list of the build tasks that this runs, see your `Gruntfile.js`.
 
+*Coming in [#49](https://github.com/stefanpenner/ember-app-kit/pull/49): Many apps use HTML5 pushState for their URLs. So you can reload the page after navigating to a URL, app-kit will serve the index.html file to any url that does not match an asset. If you follow a link to "/my_crazy_route" then reload the page, your app will still be loaded. You may wish to serve an alternative html file for the catch-all or disable this behavior: See `tasks/options/connect.js` for this.*
+
 ### ES6 Modules & the resolver
 
 Rather than use AMD (Require.js) or CommonJS (Browserify) modules, apps built using the Ember App Kit use [ES6 modules](http://www.thomasboyt.com/2013/06/21/es6-module-transpiler), which are built through the [ES6 module transpiler](https://github.com/square/es6-module-transpiler). This means that you can build your apps using syntax that will be used in future JavaScript versions, but output AMD modules that can be used by existing JS libraries.
@@ -40,7 +42,7 @@ Which will load the default export (aliased as `MyModel`) from `app/models/foo-m
 
 ## Testing
 
-The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library for testing. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
+The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
 
 To run the tests in your browser using the QUnit interface, run `grunt server` and navigate to `http://0.0.0.0:8000/tests`. Note that just like your app, your tests will auto rebuild when `grunt server` is running.
 
