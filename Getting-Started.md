@@ -70,6 +70,14 @@ import MyModel from "models/foo-model";
 
 Which will load the default export (aliased as `MyModel`) from `app/models/foo-model.js`.
 
+#### Resolving from template helpers
+
+Ember.js has several [template helpers](http://emberjs.com/guides/templates/rendering-with-helpers/) that are used to easily resolve and render views and their contexts within a template. The resolver works with these helpers, too: 
+
+* `{{partial "foo"}}` will render the template within `templates/foo.hbs`
+* `{{view "foo"}}` will render the view within `views/foo.js`.
+* `{{render "foo" "bar"}}` will render the view within `views/foo.js` using the controller within `controllers/bar.js` 
+
 ## Testing
 
 The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
