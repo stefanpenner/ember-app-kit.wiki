@@ -14,14 +14,6 @@ and navigate to
 
 to see your new app in action.
 
-### Note about grunt-cli installation.
-When you run `grunt server` you may see the following message:
-
-```
->> Local Npm module "grunt-cli" not found. Is it installed?
-```
-You can ignore this message for the time being, grunt server task should still run despite this message.
-
 ### Installing grunt without sudo
 If you are an OS X user and you are not able to install or would like to install grunt without administrator privileges, e.g. without `sudo` then you can change the npm prefix.
 
