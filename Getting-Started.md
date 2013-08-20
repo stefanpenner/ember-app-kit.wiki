@@ -40,7 +40,7 @@ PATH=$PATH:$HOME/npm/lib # Add npm modules to PATH for scripting
 
 `grunt server` is the main task used for development. It runs a static [Connect](http://www.senchalabs.org/connect/) server for both your application and its tests, and will automatically rebuild your files in the background as you update them. For a full list of the build tasks that this runs, see your `Gruntfile.js`.
 
-*Coming in [#49](https://github.com/stefanpenner/ember-app-kit/pull/49): Many apps use HTML5 pushState for their URLs. So you can reload the page after navigating to a URL, app-kit will serve the index.html file to any url that does not match an asset. If you follow a link to "/my_crazy_route" then reload the page, your app will still be loaded. You may wish to serve an alternative html file for the catch-all or disable this behavior: See `tasks/options/connect.js` for this.*
+Many apps use HTML5 pushState for their URLs. So you can reload the page after navigating to a URL, app-kit will serve the index.html file to any url that does not match an asset. If you follow a link to "/my_crazy_route" then reload the page, your app will still be loaded. You may wish to serve an alternative html file for the catch-all or disable this behavior: See `tasks/options/connect.js` for this.
 
 ### ES6 Modules & the resolver
 
