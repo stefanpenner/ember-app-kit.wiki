@@ -92,7 +92,7 @@ The app kit comes with a premade `.travis.yml` to run your tests on [Travis CI](
 
 ## Deploying
 
-`grunt build:dist` builds a minified, production-ready version of your application to `tmp/public`. After building, you can preview this version with `grunt server:dist`.
+`grunt build:dist` builds a minified, production-ready version of your application to `dist/`. After building, you can preview this version with `grunt server:dist`.
 
 By default, `build:dist` will minify and uniquely stamp `app.css`, `vendor.css`, your JS vendor dependencies, and your built `app.js` and `templates.js`. This task uses [grunt-usemin](https://github.com/yeoman/grunt-usemin) and [grunt-rev](https://github.com/cbas/grunt-rev). See their documentation, as well as their task configurations and `public/index.html`, for more information on customizing their behavior.
 
