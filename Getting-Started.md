@@ -108,7 +108,28 @@ You can use [LESS](http://lesscss.org/), [Sass](http://sass-lang.com/) *(scss on
 
 ### CoffeeScript
 
-The ES6 module transpiler has full support for [CoffeeScript](http://coffeescript.org/), and Ember App Kit does too. Simply uncomment the `coffee` entry in `Gruntfile.js` and install `grunt-contrib-coffee`. CoffeeScript can be used in both your app's source and in tests.
+To enable [CoffeeScript](http://coffeescript.org/) in Ember App Kit, you must first add `grunt-contrib-coffee` to your NPM modules:
+
+```
+npm install --save-dev grunt-contrib-coffee
+```
+
+Then edit `Gruntfile.js` and uncomment the `"coffee",` line under the `build` task. Both the `Gruntfile.js` and the modified `package.json` should be checked into source control. CoffeeScript can be used in your app's source and in tests, just use the `.coffee` extension on any file.
+
+The ES6 module transpiler does not directly support CoffeeScript, but using them together is simple. Use the `` ` `` character to escape out to JavaScript from your `.coffee` files, and use the ES6 syntax there:
+
+```coffee
+# app/models/post.coffee
+`import User from 'appkit/models/user'`
+
+Post = Em.Object.extend
+  init: (userId) ->
+    @set 'user', User.findById(userId)
+
+`export default Post`
+```
+
+Note that earlier versions of the transpiler had explicit support for CoffeeScript, but that support has been removed.
 
 ### Ember Data
 
