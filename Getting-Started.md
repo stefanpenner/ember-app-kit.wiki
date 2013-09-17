@@ -114,7 +114,7 @@ To enable [CoffeeScript](http://coffeescript.org/) in Ember App Kit, you must fi
 npm install --save-dev grunt-contrib-coffee
 ```
 
-Then edit `Gruntfile.js` and uncomment the `"coffee",` line under the `build` task. Both the `Gruntfile.js` and the modified `package.json` should be checked into source control. CoffeeScript can be used in your app's source and in tests, just use the `.coffee` extension on any file.
+The modified `package.json` should be checked into source control. CoffeeScript can be used in your app's source and in tests, just use the `.coffee` extension on any file.
 
 The ES6 module transpiler does not directly support CoffeeScript, but using them together is simple. Use the `` ` `` character to escape out to JavaScript from your `.coffee` files, and use the ES6 syntax there:
 
