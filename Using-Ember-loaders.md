@@ -29,7 +29,7 @@ You have several ways of requiring objects in your Ember app:
 ```javascript
 var OrderRoute = Ember.Route.extend({
   setupController: function() {
-    // this.controllerFor('orders'); // gives you an instance of OrdersController back
+    // this.controllerFor('orders'); // gives back an instance of OrdersController
   }
 });
 export default OrderRoute;
@@ -42,7 +42,7 @@ var OrderController = Ember.ObjectController.extend({
   needs: ['orders'],
   init: function() {
     this._super();
-    // this.get('controllers.orders'); // gives you an instance of OrdersController back
+    // this.get('controllers.orders'); // gives back an instance of OrdersController
   }
 });
 export default OrderController;
@@ -52,9 +52,9 @@ export default OrderController;
 ```javascript
 var OrderRoute = Ember.Route.extend({
   setupController: function() {
-    // this.container.lookup('route:order'); // gives you an instance of OrderRoute back
-    // this.container.lookup('controller:order'); // gives you an instance of OrderController back
-    // this.container.lookup('template:order'); // gives you an instance of OrderTemplate back
+    // this.container.lookup('route:order'); // gives back an instance of OrderRoute
+    // this.container.lookup('controller:order'); // gives back an instance of OrderController
+    // this.container.lookup('template:order'); // gives back the compiled handlebars templeate for order
   }
 });
 export default OrderRoute;
@@ -64,7 +64,7 @@ export default OrderRoute;
 ```javascript
 var OrderRoute = Ember.Route.extend({
   setupController: function() {
-    // this.container.lookupFactory('route:order'); // gives you OrderRoute type back
+    // this.container.lookupFactory('route:order'); // gives OrderRoute type back
     // this.container.lookupFactory('controller:order'); // gives you OrderController type back
   },
   model: function() {
