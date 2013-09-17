@@ -54,7 +54,7 @@ var OrderRoute = Ember.Route.extend({
   setupController: function() {
     // this.container.lookup('route:order'); // gives back an instance of OrderRoute
     // this.container.lookup('controller:order'); // gives back an instance of OrderController
-    // this.container.lookup('template:order'); // gives back the compiled handlebars templeate for order
+    // this.container.lookup('template:order'); // gives back the compiled handlebars template for order
   }
 });
 export default OrderRoute;
