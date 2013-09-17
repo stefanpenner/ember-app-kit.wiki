@@ -53,8 +53,8 @@ export default OrderController;
 var OrderRoute = Ember.Route.extend({
   setupController: function() {
     // this.container.lookup('route:order'); // gives you an instance of OrderRoute back
-    // this.container.lookup('controller:order'); // gives you an instance of OrderRoute back
-    // this.container.lookup('template:order'); // gives you an instance of OrderRoute back
+    // this.container.lookup('controller:order'); // gives you an instance of OrderController back
+    // this.container.lookup('template:order'); // gives you an instance of OrderTemplate back
   }
 });
 export default OrderRoute;
