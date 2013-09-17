@@ -60,12 +60,12 @@ var OrderRoute = Ember.Route.extend({
 export default OrderRoute;
 ```
 
-+ use `container` to look of ember object up:
++ use `container` to look up an ember object:
 ```javascript
 var OrderRoute = Ember.Route.extend({
   setupController: function() {
     // this.container.lookupFactory('route:order'); // gives you OrderRoute type back
-    // this.container.lookupFactory('controller:order'); // gives you OrderRoute type back
+    // this.container.lookupFactory('controller:order'); // gives you OrderController type back
   },
   model: function() {
     // this.container.lookupFactory('model:order') // gives you Order type back
