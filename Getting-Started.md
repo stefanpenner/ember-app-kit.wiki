@@ -5,7 +5,7 @@ Ember App Kit's primary build tool is [Grunt](http://gruntjs.com), a build tool 
 
 #### Step 2 Install Grunt
 
-`npm install -g grunt-cli`. 
+`npm install -g grunt-cli`
 
 This will install the Grunt command-line tool globally on your system. If you experience permission issues installing grunt see *Installation Troubleshooting* for more info.
 
