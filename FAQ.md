@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-### Why Ember App Kit?
+### What is Ember App Kit?
 
 EAK, is designed to unify tooling and make development of Ember JS application simple and straight forward process. Using EAK helps eliminate overhead by doing some initial setup for you such as project folder structure, testing library support, asset preprocessing and project minification.
 
