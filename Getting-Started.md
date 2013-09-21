@@ -1,20 +1,51 @@
 ## Installing
 
+#### Step 1 Install Node Package Manager (NPM)
 Ember App Kit's primary build tool is [Grunt](http://gruntjs.com), a build tool written in Node.js. If you don't already have Node installed, you can get it from [nodejs.org](http://nodejs.org/) or your package manager of choice (including [Homebrew](http://mxcl.github.io/homebrew/) on OSX).
 
-Once you've installed Node, you'll need to install the Grunt command-line tool globally with `npm install -g grunt-cli`. After that, clone the repo or [download it as a zip](https://github.com/stefanpenner/ember-app-kit/archive/master.zip) to get started with the template.
+#### Step 2 Install Grunt
 
-In the folder for your new project, run `npm install` to install the dependencies Grunt relies on to build. Once your dependencies are installed, you should be able to simply run 
+`npm install -g grunt-cli`. 
+
+This will install the Grunt command-line tool globally on your system. If you experience permission issues installing grunt see *Installation Troubleshooting* for more info.
+
+You can confirm grunt-cli is installed by typing
+
+`which grunt-cli`
+
+This should print out the path where grunt is installed on your system.
+
+#### Step 3 Clone or Download Ember App Kit
+
+`git clone git@github.com:stefanpenner/ember-app-kit.git`
+
+Or you can [download it as a zip](https://github.com/stefanpenner/ember-app-kit/archive/master.zip) to get started with the template.
+
+#### Step 4 Navigate to Ember App Kit project directory
+
+`cd ember-app-kit`
+
+#### Step 5 Install local dependencies with node package manager (npm)
+
+`npm install` 
+
+This will install the dependencies Grunt relies on to build your project from source. This will create a `node_modules` folder in your project and install the source for numerous NPM packages. 
+
+#### Step 6 Launch web server with grunt 
 
 `grunt server` 
 
-and navigate to 
+point your web browser to 
 
 `http://0.0.0.0:8000` 
 
-to see your new app in action.
+Congratulations. Have fun using Ember App Kit.
 
-### Installing npm modules with your project 
+### Installation Troubleshooting
+
+Depending on environment settings some users may experience issues getting npm and grunt up and running. 
+
+#### Installing npm modules with your project 
 
 Ideally, specific npm modules should be bundled and installed with the project itself. This makes your project more portable.
 
@@ -29,7 +60,8 @@ For example:
 * `npm install grunt-cli --save-dev`
 * `npm install bower --save-dev`
 
-#### Installing NPM packages user globally on your system without sudo
+#### Installing NPM packages in your user account without administrator privileges on your system without sudo
+
 Occasionally you might have a need to install certain modules global to your user account outside your project folder. You might want to do this is you have customized your system and bin paths. In some cases you might not want to install packages with administrator privileges. If you would like install node packages like grunt without administrator privileges, e.g. without using `sudo` then you can change the `npm prefix`.
 
 ```
