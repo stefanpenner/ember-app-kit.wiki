@@ -84,24 +84,6 @@ Ember.js has several [template helpers](http://emberjs.com/guides/templates/rend
 * `{{view "foo"}}` will render the view within `views/foo.js`.
 * `{{render "foo" "bar"}}` will render the view within `views/foo.js` using the controller within `controllers/bar.js` 
 
-#### Resolving Handlebars helpers
-
-Handlebars helpers will only be found automatically by the resolver if their name contains a dash (reverse-word, translate-text, etc.) This is the result of a choice that was made in Ember, to help both disambiguate properties from helpers, and to mitigate the performance hit of helper resolution for all bindings. The other option is to load it explicitly like so:
-
-In ``app/helpers/example.js``:
-```js
-var helperFunction = function(value, options) {
-  return value.toUpperCase();
-};
-```
-
-In ``app.js``:
-
-```js
-import exampleHelper from 'appkit/helpers/example';
-Ember.Handlebars.registerBoundHelper('example', exampleHelper);
-```
-
 ## Testing
 
 The default tests in Ember App Kit use the [QUnit](http://qunitjs.com/) library. The included tests demonstrate how to write both unit tests and acceptance/integration tests using the new [ember-testing package](http://ianpetzer.wordpress.com/2013/06/14/getting-started-with-integration-testing-ember-js-using-ember-testing-and-qunit-rails/).
